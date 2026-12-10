@@ -1,0 +1,9 @@
+transformers
+datasets
+evaluate
+sentence-transformers
+faiss-cpu
+torch
+pandas
+rouge_score
+bert_score
