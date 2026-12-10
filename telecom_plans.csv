@@ -1,0 +1,126 @@
+Provider,Plan Name,Price,Data,BYOD,Contract,Hotspot,Notes
+Bell,Elite Lite (New),60,60GB,FALSE,SmartPay,TRUE,New
+Bell,Elite Lite (Add-a-line),60,60GB,FALSE,SmartPay,TRUE,Add-a-line
+Bell,Elite Lite (HUG),60,60GB,FALSE,SmartPay,TRUE,HUG
+Bell,ExtraElite (New),45,50GB,FALSE,SmartPay,TRUE,New
+Bell,ExtraElite (Add-a-line),45,50GB,FALSE,SmartPay,TRUE,Add-a-line
+Bell,ExtraElite (HUG),45,50GB,FALSE,SmartPay,TRUE,HUG
+Bell,ExtraElite+ (New),55,100GB,FALSE,SmartPay,TRUE,New
+Bell,ExtraElite+ (Add-a-line),55,100GB,FALSE,SmartPay,TRUE,Add-a-line
+Bell,ExtraElite+ (HUG),55,100GB,FALSE,SmartPay,TRUE,HUG
+Virgin Plus,BYOP 10GB + 10GB Bonus (New),40,20GB,TRUE,No,TRUE,New
+Virgin Plus,BYOP 10GB + 10GB Bonus (Add-a-line),40,20GB,TRUE,No,TRUE,Add-a-line
+Virgin Plus,BYOP 10GB + 10GB Bonus (HUG),40,20GB,TRUE,No,TRUE,HUG
+Virgin Plus,BYOP 40GB + 10GB Bonus (New),40,50GB,TRUE,No,TRUE,New
+Virgin Plus,BYOP 40GB + 10GB Bonus (Add-a-line),40,50GB,TRUE,No,TRUE,Add-a-line
+Virgin Plus,BYOP 40GB + 10GB Bonus (HUG),40,50GB,TRUE,No,TRUE,HUG
+Virgin Plus,BYOP 60GB + 10GB Bonus (New),45,70GB,TRUE,No,TRUE,New
+Virgin Plus,BYOP 60GB + 10GB Bonus (Add-a-line),45,70GB,TRUE,No,TRUE,Add-a-line
+Virgin Plus,BYOP 60GB + 10GB Bonus (HUG),45,70GB,TRUE,No,TRUE,HUG
+Virgin Plus,SmartPay 100GB (New),55,100GB,FALSE,SmartPay,TRUE,New
+Virgin Plus,SmartPay 100GB (Add-a-line),55,100GB,FALSE,SmartPay,TRUE,Add-a-line
+Virgin Plus,SmartPay 100GB (HUG),55,100GB,FALSE,SmartPay,TRUE,HUG
+Lucky,$19 Plan,19,500MB,TRUE,Prepaid,FALSE,Auto Top-Up bonus
+Lucky,$28 Plan,28,3.5GB,TRUE,Prepaid,FALSE,Auto Top-Up bonus
+Lucky,$34 Plan,34,10GB,TRUE,Prepaid,FALSE,Auto Top-Up bonus
+Lucky,$39 Plan,39,60GB,TRUE,Prepaid,FALSE,Auto Top-Up bonus
+Lucky,$47 Plan,47,80GB,TRUE,Prepaid,FALSE,Auto Top-Up bonus
+Bell,"Elite Lite (Promo, Ontario)",35,100GB,FALSE,SmartPay,TRUE,Expanded | Promo | Ontario
+Bell,"Elite Lite (Student, Ontario)",35,Unlimited,FALSE,SmartPay,TRUE,Expanded | Student | Ontario
+Bell,"Elite Lite (Limited Offer, Ontario)",37,100GB,FALSE,SmartPay,TRUE,Expanded | Limited Offer | Ontario
+Bell,"Elite Lite (Promo, Quebec)",50,20GB,FALSE,SmartPay,TRUE,Expanded | Promo | Quebec
+Bell,"Elite Lite (Student, Quebec)",40,50GB,FALSE,SmartPay,TRUE,Expanded | Student | Quebec
+Bell,"Elite Lite (Limited Offer, Quebec)",55,Unlimited,FALSE,SmartPay,TRUE,Expanded | Limited Offer | Quebec
+Bell,"Elite Lite (Promo, Alberta)",44,20GB,FALSE,SmartPay,TRUE,Expanded | Promo | Alberta
+Bell,"Elite Lite (Student, Alberta)",52,50GB,FALSE,SmartPay,TRUE,Expanded | Student | Alberta
+Bell,"Elite Lite (Limited Offer, Alberta)",54,50GB,FALSE,SmartPay,TRUE,Expanded | Limited Offer | Alberta
+Bell,"ExtraElite (Promo, Ontario)",49,100GB,FALSE,SmartPay,TRUE,Expanded | Promo | Ontario
+Bell,"ExtraElite (Student, Ontario)",45,Unlimited,FALSE,SmartPay,TRUE,Expanded | Student | Ontario
+Bell,"ExtraElite (Limited Offer, Ontario)",49,20GB,FALSE,SmartPay,TRUE,Expanded | Limited Offer | Ontario
+Bell,"ExtraElite (Promo, Quebec)",50,100GB,FALSE,SmartPay,TRUE,Expanded | Promo | Quebec
+Bell,"ExtraElite (Student, Quebec)",43,50GB,FALSE,SmartPay,TRUE,Expanded | Student | Quebec
+Bell,"ExtraElite (Limited Offer, Quebec)",41,Unlimited,FALSE,SmartPay,TRUE,Expanded | Limited Offer | Quebec
+Bell,"ExtraElite (Promo, Alberta)",57,100GB,FALSE,SmartPay,TRUE,Expanded | Promo | Alberta
+Bell,"ExtraElite (Student, Alberta)",40,100GB,FALSE,SmartPay,TRUE,Expanded | Student | Alberta
+Bell,"ExtraElite (Limited Offer, Alberta)",60,Unlimited,FALSE,SmartPay,TRUE,Expanded | Limited Offer | Alberta
+Bell,"ExtraElite+ (Promo, Ontario)",46,50GB,FALSE,SmartPay,TRUE,Expanded | Promo | Ontario
+Bell,"ExtraElite+ (Student, Ontario)",54,10GB,FALSE,SmartPay,TRUE,Expanded | Student | Ontario
+Bell,"ExtraElite+ (Limited Offer, Ontario)",50,10GB,FALSE,SmartPay,TRUE,Expanded | Limited Offer | Ontario
+Bell,"ExtraElite+ (Promo, Quebec)",42,100GB,FALSE,SmartPay,TRUE,Expanded | Promo | Quebec
+Bell,"ExtraElite+ (Student, Quebec)",65,50GB,FALSE,SmartPay,TRUE,Expanded | Student | Quebec
+Bell,"ExtraElite+ (Limited Offer, Quebec)",50,20GB,FALSE,SmartPay,TRUE,Expanded | Limited Offer | Quebec
+Bell,"ExtraElite+ (Promo, Alberta)",60,20GB,FALSE,SmartPay,TRUE,Expanded | Promo | Alberta
+Bell,"ExtraElite+ (Student, Alberta)",55,20GB,FALSE,SmartPay,TRUE,Expanded | Student | Alberta
+Bell,"ExtraElite+ (Limited Offer, Alberta)",40,50GB,FALSE,SmartPay,TRUE,Expanded | Limited Offer | Alberta
+Virgin Plus,"BYOP 40GB (Promo, Ontario)",50,50GB,TRUE,SmartPay,TRUE,Expanded | Promo | Ontario
+Virgin Plus,"BYOP 40GB (Student, Ontario)",36,10GB,TRUE,SmartPay,TRUE,Expanded | Student | Ontario
+Virgin Plus,"BYOP 40GB (Limited Offer, Ontario)",57,50GB,TRUE,SmartPay,TRUE,Expanded | Limited Offer | Ontario
+Virgin Plus,"BYOP 40GB (Promo, Quebec)",62,10GB,TRUE,SmartPay,TRUE,Expanded | Promo | Quebec
+Virgin Plus,"BYOP 40GB (Student, Quebec)",54,Unlimited,TRUE,SmartPay,TRUE,Expanded | Student | Quebec
+Virgin Plus,"BYOP 40GB (Limited Offer, Quebec)",41,Unlimited,TRUE,SmartPay,TRUE,Expanded | Limited Offer | Quebec
+Virgin Plus,"BYOP 40GB (Promo, Alberta)",59,20GB,TRUE,SmartPay,TRUE,Expanded | Promo | Alberta
+Virgin Plus,"BYOP 40GB (Student, Alberta)",39,Unlimited,TRUE,SmartPay,TRUE,Expanded | Student | Alberta
+Virgin Plus,"BYOP 40GB (Limited Offer, Alberta)",36,10GB,TRUE,SmartPay,TRUE,Expanded | Limited Offer | Alberta
+Virgin Plus,"BYOP 60GB (Promo, Ontario)",61,50GB,TRUE,SmartPay,TRUE,Expanded | Promo | Ontario
+Virgin Plus,"BYOP 60GB (Student, Ontario)",35,20GB,TRUE,SmartPay,TRUE,Expanded | Student | Ontario
+Virgin Plus,"BYOP 60GB (Limited Offer, Ontario)",48,20GB,TRUE,SmartPay,TRUE,Expanded | Limited Offer | Ontario
+Virgin Plus,"BYOP 60GB (Promo, Quebec)",53,20GB,TRUE,SmartPay,TRUE,Expanded | Promo | Quebec
+Virgin Plus,"BYOP 60GB (Student, Quebec)",54,Unlimited,TRUE,SmartPay,TRUE,Expanded | Student | Quebec
+Virgin Plus,"BYOP 60GB (Limited Offer, Quebec)",57,50GB,TRUE,SmartPay,TRUE,Expanded | Limited Offer | Quebec
+Virgin Plus,"BYOP 60GB (Promo, Alberta)",50,20GB,TRUE,SmartPay,TRUE,Expanded | Promo | Alberta
+Virgin Plus,"BYOP 60GB (Student, Alberta)",37,20GB,TRUE,SmartPay,TRUE,Expanded | Student | Alberta
+Virgin Plus,"BYOP 60GB (Limited Offer, Alberta)",41,50GB,TRUE,SmartPay,TRUE,Expanded | Limited Offer | Alberta
+Virgin Plus,"SmartPay 100GB (Promo, Ontario)",35,50GB,FALSE,SmartPay,TRUE,Expanded | Promo | Ontario
+Virgin Plus,"SmartPay 100GB (Student, Ontario)",64,Unlimited,FALSE,SmartPay,TRUE,Expanded | Student | Ontario
+Virgin Plus,"SmartPay 100GB (Limited Offer, Ontario)",40,20GB,FALSE,SmartPay,TRUE,Expanded | Limited Offer | Ontario
+Virgin Plus,"SmartPay 100GB (Promo, Quebec)",37,Unlimited,FALSE,SmartPay,TRUE,Expanded | Promo | Quebec
+Virgin Plus,"SmartPay 100GB (Student, Quebec)",62,20GB,FALSE,SmartPay,TRUE,Expanded | Student | Quebec
+Virgin Plus,"SmartPay 100GB (Limited Offer, Quebec)",60,Unlimited,FALSE,SmartPay,TRUE,Expanded | Limited Offer | Quebec
+Virgin Plus,"SmartPay 100GB (Promo, Alberta)",35,20GB,FALSE,SmartPay,TRUE,Expanded | Promo | Alberta
+Virgin Plus,"SmartPay 100GB (Student, Alberta)",59,100GB,FALSE,SmartPay,TRUE,Expanded | Student | Alberta
+Virgin Plus,"SmartPay 100GB (Limited Offer, Alberta)",62,100GB,FALSE,SmartPay,TRUE,Expanded | Limited Offer | Alberta
+Lucky,"$19 Plan (Promo, Ontario)",35,10GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Promo | Ontario
+Lucky,"$19 Plan (Student, Ontario)",43,20GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Student | Ontario
+Lucky,"$19 Plan (Limited Offer, Ontario)",25,10GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Limited Offer | Ontario
+Lucky,"$19 Plan (Promo, Quebec)",36,100GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Promo | Quebec
+Lucky,"$19 Plan (Student, Quebec)",31,100GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Student | Quebec
+Lucky,"$19 Plan (Limited Offer, Quebec)",27,Unlimited,TRUE,Prepaid,FALSE,Prepaid Expansion | Limited Offer | Quebec
+Lucky,"$19 Plan (Promo, Alberta)",32,100GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Promo | Alberta
+Lucky,"$19 Plan (Student, Alberta)",32,50GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Student | Alberta
+Lucky,"$19 Plan (Limited Offer, Alberta)",46,50GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Limited Offer | Alberta
+Lucky,"$28 Plan (Promo, Ontario)",33,20GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Promo | Ontario
+Lucky,"$28 Plan (Student, Ontario)",26,50GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Student | Ontario
+Lucky,"$28 Plan (Limited Offer, Ontario)",32,20GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Limited Offer | Ontario
+Lucky,"$28 Plan (Promo, Quebec)",39,100GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Promo | Quebec
+Lucky,"$28 Plan (Student, Quebec)",41,100GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Student | Quebec
+Lucky,"$28 Plan (Limited Offer, Quebec)",47,10GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Limited Offer | Quebec
+Lucky,"$28 Plan (Promo, Alberta)",30,Unlimited,TRUE,Prepaid,FALSE,Prepaid Expansion | Promo | Alberta
+Lucky,"$28 Plan (Student, Alberta)",43,10GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Student | Alberta
+Lucky,"$28 Plan (Limited Offer, Alberta)",45,20GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Limited Offer | Alberta
+Lucky,"$34 Plan (Promo, Ontario)",41,Unlimited,TRUE,Prepaid,FALSE,Prepaid Expansion | Promo | Ontario
+Lucky,"$34 Plan (Student, Ontario)",27,50GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Student | Ontario
+Lucky,"$34 Plan (Limited Offer, Ontario)",38,100GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Limited Offer | Ontario
+Lucky,"$34 Plan (Promo, Quebec)",46,Unlimited,TRUE,Prepaid,FALSE,Prepaid Expansion | Promo | Quebec
+Lucky,"$34 Plan (Student, Quebec)",44,10GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Student | Quebec
+Lucky,"$34 Plan (Limited Offer, Quebec)",24,20GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Limited Offer | Quebec
+Lucky,"$34 Plan (Promo, Alberta)",28,100GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Promo | Alberta
+Lucky,"$34 Plan (Student, Alberta)",20,Unlimited,TRUE,Prepaid,FALSE,Prepaid Expansion | Student | Alberta
+Lucky,"$34 Plan (Limited Offer, Alberta)",24,Unlimited,TRUE,Prepaid,FALSE,Prepaid Expansion | Limited Offer | Alberta
+Lucky,"$39 Plan (Promo, Ontario)",20,Unlimited,TRUE,Prepaid,FALSE,Prepaid Expansion | Promo | Ontario
+Lucky,"$39 Plan (Student, Ontario)",36,50GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Student | Ontario
+Lucky,"$39 Plan (Limited Offer, Ontario)",24,20GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Limited Offer | Ontario
+Lucky,"$39 Plan (Promo, Quebec)",44,10GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Promo | Quebec
+Lucky,"$39 Plan (Student, Quebec)",19,50GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Student | Quebec
+Lucky,"$39 Plan (Limited Offer, Quebec)",37,100GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Limited Offer | Quebec
+Lucky,"$39 Plan (Promo, Alberta)",29,20GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Promo | Alberta
+Lucky,"$39 Plan (Student, Alberta)",29,Unlimited,TRUE,Prepaid,FALSE,Prepaid Expansion | Student | Alberta
+Lucky,"$39 Plan (Limited Offer, Alberta)",20,10GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Limited Offer | Alberta
+Lucky,"$47 Plan (Promo, Ontario)",20,100GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Promo | Ontario
+Lucky,"$47 Plan (Student, Ontario)",27,50GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Student | Ontario
+Lucky,"$47 Plan (Limited Offer, Ontario)",40,Unlimited,TRUE,Prepaid,FALSE,Prepaid Expansion | Limited Offer | Ontario
+Lucky,"$47 Plan (Promo, Quebec)",47,10GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Promo | Quebec
+Lucky,"$47 Plan (Student, Quebec)",33,10GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Student | Quebec
+Lucky,"$47 Plan (Limited Offer, Quebec)",28,Unlimited,TRUE,Prepaid,FALSE,Prepaid Expansion | Limited Offer | Quebec
+Lucky,"$47 Plan (Promo, Alberta)",40,100GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Promo | Alberta
+Lucky,"$47 Plan (Student, Alberta)",33,10GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Student | Alberta
+Lucky,"$47 Plan (Limited Offer, Alberta)",46,10GB,TRUE,Prepaid,FALSE,Prepaid Expansion | Limited Offer | Alberta
