@@ -5,6 +5,19 @@
 Telecom Plan Advisor is a **Retrieval-Augmented Generation (RAG)** system that helps users compare and choose wireless plans from **Bell, Virgin Plus, and Lucky Mobile**. 
 It combines **FAISS vector search** (MiniLM embeddings) with a lightweight **seq2seq LLM** (`flan-alpaca-base` or `LaMini-Flan-T5-783M`) to answer plan-related questions in natural language.
 
+## Architecture
+
+```mermaid
+flowchart LR
+    Q[User question] --> E[MiniLM sentence embedding]
+    E --> R[FAISS search over plan embeddings]
+    P[(telecom_plans.csv)] --> I[Embed plans once] --> R
+    R --> C[Top-k matching plans]
+    C --> G[Flan-T5 prompt: question + plans]
+    Q --> G
+    G --> A[Answer grounded in the plans]
+```
+
 ## How it works
 - **Retrieve**: FAISS finds the most relevant plan descriptions.  
 - **Generate**: LLM produces a concise, friendly answer grounded in retrieved plans.  
