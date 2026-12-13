@@ -26,6 +26,11 @@ flowchart LR
 # Datasets:
 - Synthetic Wireless Plans Dataset (curated from Bell, Virgin Plus and Lucky Mobile)
 
+## Plan data
+
+`telecom_plans.csv` holds **125 plans**: Lucky Mobile 50, Virgin Plus 39 and Bell 36. Columns: Provider, Plan Name,
+Price, Data, BYOD, Contract, Hotspot and Notes. Prices and plans are a curated snapshot, not live data.
+
 ## Quickstart
 ```python
 from transformers import pipeline, AutoTokenizer, AutoModelForSeq2SeqLM
