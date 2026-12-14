@@ -3,7 +3,7 @@
 [![Model](https://img.shields.io/badge/Model-Hugging%20Face-blue)](https://huggingface.co/Sathya77/Telecom_Plan_RAG_based)
 
 Telecom Plan Advisor is a **Retrieval-Augmented Generation (RAG)** system that helps users compare and choose wireless plans from **Bell, Virgin Plus, and Lucky Mobile**. 
-It combines **FAISS vector search** (MiniLM embeddings) with a lightweight **seq2seq LLM** (`flan-alpaca-base` or `LaMini-Flan-T5-783M`) to answer plan-related questions in natural language.
+It combines **FAISS vector search** (MiniLM embeddings) with a lightweight **seq2seq LLM** (`LaMini-Flan-T5-783M`, the model used in the notebook) to answer plan-related questions in natural language.
 
 ## Architecture
 
@@ -32,19 +32,15 @@ flowchart LR
 Price, Data, BYOD, Contract, Hotspot and Notes. Prices and plans are a curated snapshot, not live data.
 
 ## Quickstart
-```python
-from transformers import pipeline, AutoTokenizer, AutoModelForSeq2SeqLM
-import faiss, pandas as pd
-from sentence_transformers import SentenceTransformer
 
-# Load model
-tokenizer = AutoTokenizer.from_pretrained("declare-lab/flan-alpaca-base")
-model = AutoModelForSeq2SeqLM.from_pretrained("declare-lab/flan-alpaca-base")
-qa = pipeline("text2text-generation", model=model, tokenizer=tokenizer)
-
-# Example
-print(qa("Best BYOD plan under $50 from Virgin Plus?", max_new_tokens=100)[0]["generated_text"])
+```bash
+pip install -r requirements.txt
+python ask.py "best BYOD plan from Virgin Plus under $60" --show-plans
 ```
+
+`ask.py` runs the same steps as the notebook: each plan becomes a sentence, all sentences are embedded with
+all-MiniLM-L6-v2, the closest plans to the question are retrieved by cosine similarity, and LaMini-Flan-T5-783M
+writes the answer from those plans only.
 
 ## 📊 Evaluation Results
 
