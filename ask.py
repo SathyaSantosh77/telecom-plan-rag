@@ -1,0 +1,43 @@
+"""Ask the plan advisor a question.
+
+Usage:
+    python ask.py "best BYOD plan from Virgin Plus under $60"
+    python ask.py --model google/flan-t5-small "..."     # a smaller answer model for a quick try
+
+Downloads all-MiniLM-L6-v2 and the answer model on first use.
+"""
+import argparse
+
+from plan_advisor.plans import describe, load_plans
+from plan_advisor.prompt import build_prompt, clean_answer
+from plan_advisor.retrieval import PlanIndex
+
+EMBEDDER = "all-MiniLM-L6-v2"
+ANSWER_MODEL = "MBZUAI/LaMini-Flan-T5-783M"   # the model used in the notebook
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("question")
+    parser.add_argument("--model", default=ANSWER_MODEL)
+    parser.add_argument("-k", type=int, default=5, help="how many plans to give the answer model")
+    parser.add_argument("--show-plans", action="store_true", help="also print the retrieved plans")
+    args = parser.parse_args()
+
+    from sentence_transformers import SentenceTransformer
+    from transformers import pipeline
+
+    descriptions = [describe(p) for p in load_plans()]
+    index = PlanIndex(SentenceTransformer(EMBEDDER).encode, descriptions)
+    hits = index.search(args.question, k=args.k)
+    if args.show_plans:
+        for i, score in hits:
+            print(f"[{score:.2f}] {descriptions[i]}")
+        print()
+    generate = pipeline("text2text-generation", model=args.model)
+    prompt = build_prompt(args.question, [descriptions[i] for i, _ in hits])
+    print(clean_answer(generate(prompt, max_new_tokens=100, do_sample=False)[0]["generated_text"]))
+
+
+if __name__ == "__main__":
+    main()
