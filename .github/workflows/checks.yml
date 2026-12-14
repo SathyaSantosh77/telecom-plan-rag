@@ -12,7 +12,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Python files compile
-        run: echo no python files
-      - name: Notebooks are valid JSON
-        run: python -c "import json; [json.load(open(n, encoding='utf-8')) for n in ['Plan_Advisor_RAG.ipynb']]; print('notebooks ok')"
+      - name: Install
+        run: pip install numpy pytest ruff
+      - name: Lint
+        run: ruff check .
+      - name: Script compiles
+        run: python -m py_compile ask.py
+      - name: Notebook is valid JSON
+        run: python -c "import json; json.load(open('Plan_Advisor_RAG.ipynb', encoding='utf-8'))"
+      - name: Unit tests (no model download)
+        run: pytest -q
