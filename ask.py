@@ -25,7 +25,7 @@ def main() -> None:
     args = parser.parse_args()
 
     from sentence_transformers import SentenceTransformer
-    from transformers import pipeline
+    from transformers import AutoModelForSeq2SeqLM, AutoTokenizer
 
     descriptions = [describe(p) for p in load_plans()]
     index = PlanIndex(SentenceTransformer(EMBEDDER).encode, descriptions)
@@ -34,9 +34,13 @@ def main() -> None:
         for i, score in hits:
             print(f"[{score:.2f}] {descriptions[i]}")
         print()
-    generate = pipeline("text2text-generation", model=args.model)
+    # generate() directly instead of the "text2text-generation" pipeline, which transformers 5 removed
+    tokenizer = AutoTokenizer.from_pretrained(args.model)
+    model = AutoModelForSeq2SeqLM.from_pretrained(args.model)
     prompt = build_prompt(args.question, [descriptions[i] for i, _ in hits])
-    print(clean_answer(generate(prompt, max_new_tokens=100, do_sample=False)[0]["generated_text"]))
+    inputs = tokenizer(prompt, return_tensors="pt", truncation=True)
+    output = model.generate(**inputs, max_new_tokens=100, do_sample=False)
+    print(clean_answer(tokenizer.decode(output[0], skip_special_tokens=True)))
 
 
 if __name__ == "__main__":
