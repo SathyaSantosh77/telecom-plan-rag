@@ -1,6 +1,8 @@
 from pathlib import Path
 
-from plan_advisor.plans import as_bool, describe, load_plans
+import pytest
+
+from plan_advisor.plans import as_bool, customer_note, describe, load_plans
 
 CSV = Path(__file__).resolve().parents[1] / "telecom_plans.csv"
 
@@ -31,3 +33,18 @@ def test_add_a_line_and_upgrade_notes():
 def test_the_plans_are_found_from_any_folder(tmp_path, monkeypatch):
     monkeypatch.chdir(tmp_path)
     assert len(load_plans()) == 125
+
+
+@pytest.mark.parametrize("notes, expected", [
+    ("Expanded | Student | Ontario", "students in Ontario"),
+    ("Prepaid Expansion | Promo | Quebec", "all customers in Quebec as a promotion"),
+    ("Expanded | Limited Offer | Alberta", "all customers in Alberta as a limited offer"),
+    ("Auto Top-Up bonus", "all customers with an Auto Top-Up bonus"),
+])
+def test_regional_and_prepaid_plans_name_their_customers(notes, expected):
+    assert customer_note({"Provider": "Bell", "Notes": notes}) == expected
+
+
+def test_only_hug_plans_are_described_as_hardware_upgrades():
+    upgrades = [p for p in load_plans(CSV) if "hardware upgrade" in describe(p)]
+    assert len(upgrades) == 7 and {p["Notes"] for p in upgrades} == {"HUG"}
