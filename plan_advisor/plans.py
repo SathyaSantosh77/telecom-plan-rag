@@ -1,5 +1,8 @@
 """Loading telecom_plans.csv and turning each plan into the sentence that gets embedded (same text as the notebook)."""
 import csv
+from pathlib import Path
+
+PLANS_CSV = Path(__file__).resolve().parents[1] / "telecom_plans.csv"
 
 TRUE_WORDS = {"true", "yes", "1"}
 
@@ -9,7 +12,7 @@ def as_bool(value) -> bool:
     return value if isinstance(value, bool) else str(value).strip().lower() in TRUE_WORDS
 
 
-def load_plans(path: str = "telecom_plans.csv"):
+def load_plans(path=PLANS_CSV):
     with open(path, encoding="utf-8-sig", newline="") as f:
         return list(csv.DictReader(f))
 

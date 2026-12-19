@@ -26,3 +26,8 @@ def test_add_a_line_and_upgrade_notes():
     base = {"Provider": "Lucky", "Plan Name": "X", "Price": "30", "Data": "5GB", "BYOD": "TRUE", "Hotspot": "FALSE"}
     assert "adding a line on existing Lucky account" in describe(dict(base, Notes="Add-a-line"))
     assert "hardware upgrade customers only" in describe(dict(base, Notes="HUG"))
+
+
+def test_the_plans_are_found_from_any_folder(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    assert len(load_plans()) == 125
