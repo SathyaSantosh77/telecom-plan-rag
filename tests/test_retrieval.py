@@ -21,3 +21,9 @@ def test_scores_are_cosine_similarities():
     index = PlanIndex(bag_of_words, ["bell", "virgin"])
     (best, score), _ = index.search("bell")
     assert best == 0 and abs(score - 1.0) < 1e-6
+
+
+def test_search_can_be_limited_to_some_plans():
+    index = PlanIndex(bag_of_words, ["virgin byod", "bell byod", "bell hotspot"])
+    assert [i for i, _ in index.search("virgin byod", k=5, allowed=[1, 2])] == [1, 2]
+    assert index.search("virgin byod", allowed=[]) == []

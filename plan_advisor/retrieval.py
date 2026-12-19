@@ -17,8 +17,12 @@ class PlanIndex:
         self.descriptions = list(descriptions)
         self.vectors = normalize(embed(self.descriptions))
 
-    def search(self, query: str, k: int = 5):
-        """[(plan index, cosine score)] for the k most similar plans, best first."""
+    def search(self, query: str, k: int = 5, allowed=None):
+        """[(plan index, cosine score)] for the k most similar plans, best first. `allowed` limits the search to
+        those plan indices; fewer than k results come back when fewer plans are allowed."""
         scores = self.vectors @ normalize(self.embed([query]))[0]
-        top = np.argsort(-scores)[:k]
-        return [(int(i), float(scores[i])) for i in top]
+        order = [int(i) for i in np.argsort(-scores)]
+        if allowed is not None:
+            allowed = set(allowed)
+            order = [i for i in order if i in allowed]
+        return [(i, float(scores[i])) for i in order[:k]]
