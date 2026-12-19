@@ -8,9 +8,8 @@ Downloads all-MiniLM-L6-v2 and the answer model on first use.
 """
 import argparse
 
-from plan_advisor.plans import describe, load_plans
+from plan_advisor.advisor import PlanAdvisor
 from plan_advisor.prompt import build_prompt, clean_answer
-from plan_advisor.retrieval import PlanIndex
 
 EMBEDDER = "all-MiniLM-L6-v2"
 ANSWER_MODEL = "MBZUAI/LaMini-Flan-T5-783M"   # the model used in the notebook
@@ -27,9 +26,12 @@ def main() -> None:
     from sentence_transformers import SentenceTransformer
     from transformers import AutoModelForSeq2SeqLM, AutoTokenizer
 
-    descriptions = [describe(p) for p in load_plans()]
-    index = PlanIndex(SentenceTransformer(EMBEDDER).encode, descriptions)
-    hits = index.search(args.question, k=args.k)
+    advisor = PlanAdvisor(SentenceTransformer(EMBEDDER).encode)
+    descriptions = advisor.descriptions
+    hits = advisor.find(args.question, k=args.k)
+    if not hits:
+        print("No plan meets all the limits in that question. Try a higher price or fewer conditions.")
+        return
     if args.show_plans:
         for i, score in hits:
             print(f"[{score:.2f}] {descriptions[i]}")
